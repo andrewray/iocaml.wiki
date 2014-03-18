@@ -44,3 +44,29 @@ $ python -m IPython [args]
 ```
 
 from the directory the package in unpacked to.
+
+## Configuring IPython for IOCaml
+
+Run IPython to setup a new iocaml profile
+
+```
+$ ipython profile create iocaml
+```
+
+This will create a new profile hidden away in your home directory.  You can find out where with
+
+```
+$ ipython locate profile iocaml
+```
+
+Copy the default IOcaml profile files to the IPython profile
+
+```
+cp -r `opam config var share`/iocaml/profile/* `ipython locate profile iocaml`
+```
+
+Now you can run iocaml with
+
+```
+$ ipython notebook --profile=iocaml
+```
