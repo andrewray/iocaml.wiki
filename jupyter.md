@@ -12,7 +12,7 @@ When all steps are done to test changes in the code required to make only two th
 
 - Install Jupyter. This step involves some dealing with python infrastructure. 
   
-  Use `pip install --user --upgrade jupiter` command to install Jupyter for the current user, not system-wide. 
+  Use `pip install --user --upgrade jupyter` command to install Jupyter for the current user, not system-wide. 
   
   It is recommend to create a python virtual environment and install Jupiter there for better isolation. Your choice depends on the confidence in Python ecosystem.
   
