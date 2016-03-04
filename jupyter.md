@@ -22,7 +22,7 @@ When all steps are done to test changes in the code required to make only two th
   
   - Go to the `iocaml` project directory.
     
-  - Create a `kernel.son` file with the following content
+  - Create a `kernel.json` file with the following content
     
     ``` 
     {
